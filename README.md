@@ -31,4 +31,4 @@ This is a queuing model in which the arrival is Marcovian and departure distribu
 
 ## Result :
 Output fetched successfully.
-## Github Source: https://github.com/Rifana11/Single-server-infinite-capacity---Markov-Model.git
+## Github Source: https://github.com/dhivyarajarm/Single-server-infinite-capacity---Markov-Model.git
